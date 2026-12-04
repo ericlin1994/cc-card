@@ -1485,17 +1485,16 @@
                       "weight": "regular",
                       "color": "#D9B98C",
                       "wrap": false,
-                      "flex": 1
+                      "flex": 0
                     },
                     {
                       "type": "text",
                       "text": "0953-793-963",
-                      "size": "md",
+                      "size": "sm",
                       "weight": "bold",
                       "color": "#FFFFFF",
                       "wrap": true,
-                      "margin": "none",
-                      "flex": 7
+                      "flex": 8
                     }
                   ],
                   "spacing": "sm",
@@ -1517,17 +1516,16 @@
                       "weight": "regular",
                       "color": "#D9B98C",
                       "wrap": false,
-                      "flex": 1
+                      "flex": 0
                     },
                     {
                       "type": "text",
                       "text": "@beamlink（官方 LINE）",
-                      "size": "md",
+                      "size": "sm",
                       "weight": "bold",
                       "color": "#FFFFFF",
                       "wrap": true,
-                      "margin": "none",
-                      "flex": 7
+                      "flex": 8
                     }
                   ],
                   "spacing": "sm",
@@ -1549,7 +1547,7 @@
                       "weight": "regular",
                       "color": "#D9B98C",
                       "wrap": false,
-                      "flex": 1
+                      "flex": 0
                     },
                     {
                       "type": "text",
@@ -1558,8 +1556,7 @@
                       "weight": "regular",
                       "color": "#FFFFFF",
                       "wrap": true,
-                      "margin": "none",
-                      "flex": 7
+                      "flex": 8
                     }
                   ],
                   "spacing": "sm",
@@ -1581,17 +1578,16 @@
                       "weight": "regular",
                       "color": "#D9B98C",
                       "wrap": false,
-                      "flex": 1
+                      "flex": 0
                     },
                     {
                       "type": "text",
                       "text": "台北總部 信義區松勤街86號4樓",
-                      "size": "xs",
+                      "size": "sm",
                       "weight": "regular",
                       "color": "#FFFFFF",
                       "wrap": true,
-                      "margin": "none",
-                      "flex": 7
+                      "flex": 8
                     }
                   ],
                   "spacing": "sm",
@@ -1613,17 +1609,16 @@
                       "weight": "regular",
                       "color": "#D9B98C",
                       "wrap": false,
-                      "flex": 1
+                      "flex": 0
                     },
                     {
                       "type": "text",
                       "text": "台中分部 南屯區河南路四段267號",
-                      "size": "xs",
+                      "size": "sm",
                       "weight": "regular",
                       "color": "#FFFFFF",
                       "wrap": true,
-                      "margin": "none",
-                      "flex": 7
+                      "flex": 8
                     }
                   ],
                   "spacing": "sm",
@@ -1645,7 +1640,7 @@
                       "weight": "regular",
                       "color": "#D9B98C",
                       "wrap": false,
-                      "flex": 1
+                      "flex": 0
                     },
                     {
                       "type": "text",
@@ -1654,8 +1649,7 @@
                       "weight": "regular",
                       "color": "#FFFFFF",
                       "wrap": true,
-                      "margin": "none",
-                      "flex": 7
+                      "flex": 8
                     }
                   ],
                   "spacing": "sm",
