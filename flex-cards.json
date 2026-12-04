@@ -1586,7 +1586,7 @@
                     {
                       "type": "text",
                       "text": "台北總部 信義區松勤街86號4樓",
-                      "size": "md",
+                      "size": "sm",
                       "weight": "regular",
                       "color": "#FFFFFF",
                       "wrap": true,
@@ -1618,7 +1618,7 @@
                     {
                       "type": "text",
                       "text": "台中分部 南屯區河南路四段267號",
-                      "size": "md",
+                      "size": "sm",
                       "weight": "regular",
                       "color": "#FFFFFF",
                       "wrap": true,
