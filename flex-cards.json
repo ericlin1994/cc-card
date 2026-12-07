@@ -109,7 +109,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -131,8 +131,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=market&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=projects&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -219,7 +219,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02&v=2026-12-07-02#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02"
                   }
                 }
               ],
@@ -348,7 +348,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -370,8 +370,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=market&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=projects&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -458,7 +458,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02&v=2026-12-07-02#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02"
                   }
                 }
               ],
@@ -587,7 +587,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -609,8 +609,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=market&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=projects&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -697,7 +697,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02&v=2026-12-07-02#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02"
                   }
                 }
               ],
@@ -826,7 +826,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -848,8 +848,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=market&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=projects&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -936,7 +936,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02&v=2026-12-07-02#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02"
                   }
                 }
               ],
@@ -1065,7 +1065,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -1087,8 +1087,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=market&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=projects&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -1175,7 +1175,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02&v=2026-12-07-02#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02"
                   }
                 }
               ],
@@ -1303,7 +1303,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -1325,8 +1325,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=market&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=projects&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -1413,7 +1413,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02&v=2026-12-07-02#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02"
                   }
                 }
               ],
@@ -1818,7 +1818,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -1840,8 +1840,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=market&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=cc&to=projects&u=https%3A%2F%2Fcc.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -1928,7 +1928,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02&v=2026-12-07-02#share=1&c=cc&src=https%3A%2F%2Fcc.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-02"
                   }
                 }
               ],
